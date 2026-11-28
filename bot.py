@@ -6,13 +6,13 @@ TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
 
 YOUR_MESSAGE = """The fastest, the best, the Captain of Hamburg
 
-https://t.me/highplugaus
-https://t.me/highplugaus
+https://t.me/hamburgunterkontrole
+https://t.me/hamburgunterkontrole
 
 ✅ Click on links HERE 👇
 
-https://t.me/highplugaus
-https://t.me/highplugaus
+https://t.me/hamburgunterkontrole
+https://t.me/hamburgunterkontrole
 
 ✅ FOR ORDER HERE 👆"""
 
